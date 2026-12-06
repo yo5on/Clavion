@@ -1,5 +1,8 @@
 <div align="center">
-<samp><b>CLAVION — Insurance Claims Intelligence</b></samp>
+<samp><b>CLAVION — INSURANCE CLAIMS INTELLIGENCE</b></samp>
+
+<samp>react · typescript · python · fastapi · sqlite · ocr</samp>
+
 </div>
 
 ---
